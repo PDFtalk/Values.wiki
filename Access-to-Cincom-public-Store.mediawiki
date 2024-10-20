@@ -1,0 +1,20 @@
+====== Source code at Cincom's Public Store ======
+
+
+The source code is in Cincom's public store.\\
+You need VisualWorks (7.6 or later) with **StoreForPostgreSQL** loaded.
+
+To connect to the repository, enter the following in the store connection dialog:
+  Interface:   PostgresSocketConnection  "PostgreSQLEXDIConnection prior to VW 8.0"
+  Environment: store.cincomsmalltalk.com:5432_store_public
+  User name:   guest
+  Password:    guest
+  Table Owner: BERN
+
+Also set the prerequisite options to load from store:
+
+{{::storesettings.png?nolink|}}
+
+Strongly recommended is to set the browser option "Show bundle contents in load order", because the load order is important in this project:
+
+{{::browsersettings.png?nolink|}}
